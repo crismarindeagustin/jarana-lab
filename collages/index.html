@@ -174,6 +174,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     grid-column: 3 / 8;
     margin-top: -30px;
   }
+  .collage-piece:nth-child(8) {
+    grid-column: 8 / 13;
+    margin-top: 40px;
+  }
 
   .collage-piece img {
     width: 100%;
@@ -296,6 +300,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .collage-piece:nth-child(5) { grid-column: 1 / 2; margin-top: 0; }
     .collage-piece:nth-child(6) { grid-column: 2 / 3; margin-top: 32px; }
     .collage-piece:nth-child(7) { grid-column: 1 / 2; margin-top: 0; }
+    .collage-piece:nth-child(8) { grid-column: 2 / 3; margin-top: 32px; }
   }
 
   /* LIGHTBOX */
@@ -451,7 +456,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <header class="page-header">
   <h1 class="page-title">collages</h1>
-  <span class="page-count">7 piezas</span>
+  <span class="page-count">8 piezas</span>
 </header>
 
 <main class="scatter-wrap">
@@ -512,6 +517,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 
+  <div class="collage-piece" data-index="7">
+    <img src="Budapest_web.jpg" alt="Budapest">
+    <div class="collage-label">
+      <span class="collage-name">budapest</span>
+      <span class="collage-num">08</span>
+    </div>
+  </div>
+
 </main>
 
 <!-- LIGHTBOX -->
@@ -554,6 +567,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     { src: 'Génova.jpg',     name: 'génova' },
     { src: 'Copenhague.jpg', name: 'copenhague' },
     { src: 'Milán.jpg',      name: 'milán' },
+    { src: 'Budapest_web.jpg', name: 'budapest' },
   ];
 
   const lightbox    = document.getElementById('lightbox');
